@@ -2,13 +2,16 @@
 
 # JORDAN VILLON
 
-### Head · Lead · Principal Data Science
+### Data Scientist & Economist · Data & AI Technical Leadership
 
-**Data & AI leadership for high-stakes decisions**  
-Causal inference · Credit risk · Forecasting · Geospatial ML · Applied AI/LLM evaluation
+**I build data and AI systems that help people make better decisions under uncertainty.**
+
+Causal inference · Machine learning · Risk & forecasting · Geospatial analytics · LLM evaluation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-JORDAN%20VILLON-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jordanvt18/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-111111?logo=googlechrome&logoColor=white)](https://jordanvt18.github.io/jordanvillont.github.io/)
+
+[Case studies](https://jordanvt18.github.io/jordanvillont.github.io/case-studies/) · [Projects](https://jordanvt18.github.io/jordanvillont.github.io/projects/) · [Publications & talks](https://jordanvt18.github.io/jordanvillont.github.io/publications/)
 
 </div>
 
@@ -16,42 +19,46 @@ Causal inference · Credit risk · Forecasting · Geospatial ML · Applied AI/LL
 
 ## About me
 
-I design and lead end-to-end data science systems that convert uncertainty into measurable business decisions across Banking, FMCG, Retail, Agriculture, and the Public Sector in LatAm.
+I'm a data scientist and economist based in Ecuador, combining statistical rigor, software engineering and business strategy to turn complex data into actionable insights.
 
-From strategy to production, I focus on statistical rigor, delivery speed, and decision impact.
+My work spans banking, consumer goods, agriculture, real estate and public-sector analytics in Latin America. I focus on the full lifecycle, from defining the decision and evaluating a model to building systems that people can use.
 
-## Highlights
+## Featured projects
 
-- Lead cross-functional Data & AI initiatives from hypothesis design to production deployment.
-- Build causal and predictive systems for investment, risk, and operational planning.
-- Combine econometrics, ML, and product engineering to deliver executive-grade decision intelligence.
+Explore the problem, methodology and code behind each project.
 
-## Focus areas
+| Project | Why it matters | Technical approach |
+|---|---|---|
+| **[Radar de Valorización Urbana](https://github.com/jordanvt18/radar-valorizacion-urbana)** | Estimate real-estate values in Quito and Guayaquil with quantified uncertainty. | Geospatial ETL, multimodal ML, conformal prediction, FastAPI |
+| **[Commercial Causal Evals](https://github.com/jordanvt18/commercial-causal-evals)** | Evaluate whether an AI agent can answer commercial questions with numerically faithful, statistically honest results. | Causal inference, regression discontinuity, LLM agent evaluation |
+| **[Banana Disease Detection](https://github.com/jordanvt18/banana-disease-detection)** | Identify crop diseases from leaf images to support earlier intervention. | PyTorch, transfer learning, stratified 5-fold validation, ONNX |
+| **[Bioseguridad Camarón AI](https://github.com/jordanvt18/bioseguridad-camaron-AI)** | Model disease outbreak risks and mitigation strategies in shrimp farming. | Time-series deep learning, reinforcement learning, FastAPI |
+| **[Ecuador Reservoir Monitor](https://github.com/jordanvt18/cotas-embalses-ecuador)** | Make historical hydroelectric reservoir levels accessible to citizens. | Python, automated data collection, reproducible open-data analysis |
+| **[Ecuador Employment & Crime](https://github.com/jordanvt18/ec-empleo-crimen)** | Explore provincial labor-market conditions and homicide trends using official data. | Geospatial analysis, panel econometrics, CRISP-DM |
 
-| Area | Leadership impact |
+### Explore the data
+
+For interactive visualizations and research that anyone can explore:
+
+- [Ecuador reservoir levels](https://jordanvt18.github.io/cotas-embalses-ecuador/) — historical measurements from official sources.
+- [Employment and crime in Ecuador](https://jordanvt18.github.io/ec-empleo-crimen/) — provincial analysis and interactive visualizations.
+- [Ecuador crime analysis](https://jordanvt18.github.io/ecuador-crime-analysis/) — crime trends, spatial analytics and forecasting.
+
+## Technical focus
+
+| Expertise | Tools & methods |
 |---|---|
-| **Causal Inference** | Decision frameworks that quantify impact before capital is committed. |
-| **Credit Risk** | Lending and financial-risk models with transparent comparative analysis. |
-| **Forecasting** | Demand and risk time-series pipelines for proactive planning. |
-| **Geospatial ML** | Spatial intelligence for valuation, hazard, and monitoring systems. |
-| **Applied AI / LLM Evaluation** | Evaluation harnesses with measurable fidelity, reliability, and honesty metrics. |
+| **Data & engineering** | Python, R, SQL, PySpark, Databricks |
+| **Inference & forecasting** | Econometrics, causal inference, time series, credit risk, uncertainty quantification |
+| **Machine learning & AI** | PyTorch, scikit-learn, LightGBM, computer vision, reinforcement learning, LLM evaluation |
+| **Delivery & visualization** | FastAPI, Docker, AWS, GitHub Actions, Power BI, Tableau |
 
-## Selected work
+I prioritize reproducible analysis, transparent assumptions, rigorous evaluation and practical delivery. For developers, the featured repositories are the best place to explore architectures, code and documented results.
 
-| Project | What it delivers |
-|---|---|
-| **[Radar de Valorización Urbana](https://github.com/jordanvt18/radar-valorizacion-urbana)** | Geospatial valuation intelligence for Quito & Guayaquil with multimodal ML + FastAPI delivery. |
-| **[Commercial Causal Evals](https://github.com/jordanvt18/commercial-causal-evals)** | LLM-agent evaluation grounded in causal inference with golden datasets and strict quality metrics. |
-| **[Banana Disease Detection](https://github.com/jordanvt18/banana-disease-detection)** | Production-oriented computer vision for agriculture disease detection using PyTorch and OpenCV. |
-| **[Ecuador Crime Analysis](https://github.com/jordanvt18/ecuador-crime-analysis)** | Spatial analytics and forecasting system with interactive decision dashboards. |
-| **[Bioseguridad Camarón AI](https://github.com/jordanvt18/bioseguridad-camaron-AI)** | Early-warning modeling for aquaculture outbreaks with ETL, deep learning, and reinforcement learning. |
+## Let's connect
 
-## Stack
+Interested in data science, applied AI, open data or research collaboration? Explore my work on GitHub, visit my bilingual portfolio or reach out on LinkedIn.
 
-**Languages & Data:** Python · R · SQL · PySpark · Databricks  
-**ML & Methods:** PyTorch · Scikit-learn · Causal Inference · Time Series · Spatial Analytics · Credit Risk  
-**Delivery:** FastAPI · AWS · Power BI · Tableau
+[LinkedIn](https://www.linkedin.com/in/jordanvt18/) · [Portfolio (ES/EN)](https://jordanvt18.github.io/jordanvillont.github.io/)
 
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/jordanvt18/) · [Portfolio](https://jordanvt18.github.io/jordanvillont.github.io/)
+**En español:** diseño sistemas de datos e IA para decisiones de negocio y análisis de interés público. Puedes explorar mis casos de estudio, proyectos y visualizaciones en el portafolio.
