@@ -1,13 +1,13 @@
 <div align="center">
 
-# Jordan V
+# JORDAN VILLON
 
 ### Head · Lead · Principal Data Science
 
 **Data & AI leadership for high-stakes decisions**  
 Causal inference · Credit risk · Forecasting · Geospatial ML · Applied AI/LLM evaluation
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jordan%20Vill%C3%B3n-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jordanvt18/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-JORDAN%20VILLON-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jordanvt18/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-111111?logo=googlechrome&logoColor=white)](https://jordanvt18.github.io/jordanvillont.github.io/)
 
 </div>
