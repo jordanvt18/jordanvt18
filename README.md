@@ -7,7 +7,7 @@
 **Data & AI leadership for high-stakes decisions**  
 Causal inference · Credit risk · Forecasting · Geospatial ML · Applied AI/LLM evaluation
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jordan%20Vill%C3%B3n-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jordanvillontorres/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jordan%20Vill%C3%B3n-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jordanvt18/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-111111?logo=googlechrome&logoColor=white)](https://jordanvt18.github.io/jordanvillont.github.io/)
 
 </div>
@@ -54,4 +54,4 @@ From strategy to production, I focus on statistical rigor, delivery speed, and d
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/jordanvillontorres/) · [Portfolio](https://jordanvt18.github.io/jordanvillont.github.io/)
+[LinkedIn](https://www.linkedin.com/in/jordanvt18/) · [Portfolio](https://jordanvt18.github.io/jordanvillont.github.io/)
